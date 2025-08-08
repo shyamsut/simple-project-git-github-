@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+.vscode/
+
+# node / terraform / logs
+node_modules/
+.terraform/
+*.log
+terraform.tfstate*
+
